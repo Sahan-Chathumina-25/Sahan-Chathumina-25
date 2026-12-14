@@ -109,7 +109,7 @@ Small projects built while learning. Details and source are in the linked reposi
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-Sahan--Chathumina--25-101820?style=for-the-badge&logo=github&logoColor=00D9FF)](https://github.com/Sahan-Chathumina-25)
-[![Portfolio](https://img.shields.io/badge/Portfolio-sahancs.is--a.dev-101820?style=for-the-badge)](https://sahancs.is-a.dev/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-sahancs.dev-101820?style=for-the-badge)](https://sahancs.dev/)
 [![Security Research](https://img.shields.io/badge/Research-research.sahancs.is--a.dev-101820?style=for-the-badge&logo=linux&logoColor=00D9FF)](https://research.sahancs.is-a.dev/)
 
 </div>
